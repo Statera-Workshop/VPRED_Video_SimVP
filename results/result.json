@@ -1,0 +1,16 @@
+{
+ "name": "vid_simvp",
+ "group": "VIDPRED",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below mean-frame MSE",
+ "metric": "test MSE",
+ "value": 0.0107,
+ "chance": 0.0811,
+ "first10_loss": 0.01966,
+ "last10_loss": 0.01006,
+ "gpu_h": 0.084,
+ "gpu": "1",
+ "date": "2026-12-14 10:05",
+ "notes": "copy-last-frame MSE 0.02056 (strong baseline, not the pass rule); train windows 5307, test 640; steps 6000"
+}
